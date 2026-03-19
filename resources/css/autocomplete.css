@@ -1,0 +1,115 @@
+/* =======================================
+ * 🎨 ESTILOS GERAIS DO CONTAINER
+ * Garante que a lista flutue corretamente
+ * ======================================= */
+.autocomplete-container {
+    position: relative;
+    width: 100%; /* Ajustado para melhor responsividade */
+    max-width: 400px; /* Limite de largura para desktop */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =======================================
+ * ✏️ ESTILO DO INPUT
+ * Foco na usabilidade e feedback
+ * ======================================= */
+[data-autocomplete-input] {
+    width: 100%;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: 8px; /* Cantos mais arredondados */
+    box-sizing: border-box; 
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito de foco (melhor feedback visual) */
+[data-autocomplete-input]:focus {
+    border-color: #007bff; /* Cor primária do seu sistema */
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); /* Efeito "glow" suave */
+    outline: none; /* Remove a borda de foco padrão do navegador */
+}
+
+/* =======================================
+ * 📋 ESTILO DA LISTA DE SUGESTÕES
+ * ======================================= */
+.autocomplete-list {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 0 0; /* Adiciona uma pequena margem para separar do input */
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    right: 0;
+    
+    /* Borda e sombra aprimoradas */
+    border: 1px solid #e0e0e0;
+    border-radius: 8px; /* Mantém a lista com cantos arredondados */
+    max-height: 250px; /* Aumentado para mais sugestões */
+    overflow-y: auto;
+    background-color: #ffffff;
+    z-index: 1000; /* Z-index alto para garantir que fique no topo */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15); /* Sombra mais profunda */
+}
+
+/* Remove a borda e arredonda a parte de cima da lista para unir visualmente */
+.autocomplete-list li:first-child {
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+.autocomplete-list li:last-child {
+    border-bottom-left-radius: 7px;
+    border-bottom-right-radius: 7px;
+    border-bottom: none;
+}
+
+
+/* =======================================
+ * 👆 ESTILO DOS ITENS DA LISTA
+ * ======================================= */
+.autocomplete-list li {
+    padding: 12px 15px; /* Combina com o padding do input */
+    cursor: pointer;
+    border-bottom: 1px solid #f5f5f5; /* Linhas divisórias muito suaves */
+    transition: background-color 0.2s;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Efeito Hover e Foco (navegação por teclado) */
+.autocomplete-list li:hover,
+.autocomplete-list li.is-active { /* Adicione a classe 'is-active' via JS ao selecionar com teclado */
+    background-color: #e9f5ff; /* Fundo azul claro para destaque */
+    color: #007bff; /* Cor do texto destacada */
+}
+
+/* =======================================
+ * 🚫 ESTILO PARA ESCONDER A LISTA VAZIA
+ * Simplificado para maior robustez
+ * ======================================= */
+
+/* Esconde a lista. O JS deve gerenciar a exibição/ocultação,
+   mas esta regra garante que não apareçam bordas feias quando vazia. */
+.autocomplete-list:empty {
+    /* Não precisa de box-shadow, pois ela é nula */
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Efeito Hover e Foco (navegação por teclado) */
+.autocomplete-list li:hover,
+/* 🔑 CLASSE PARA NAVEGAÇÃO POR TECLADO */
+.autocomplete-list li.is-active { 
+    background-color: #e9f5ff; /* Fundo azul claro para destaque */
+    color: #007bff; /* Cor do texto destacada */
+    transition: background-color 0.2s;
+}
+
+/* Efeito Hover e Foco (navegação por teclado) */
+.autocomplete-list li:hover,
+/* 🔑 CLASSE PARA NAVEGAÇÃO POR TECLADO */
+.autocomplete-list li.is-active { 
+    background-color: #e9f5ff; /* Fundo azul claro para destaque */
+    color: #007bff; /* Cor do texto destacada */
+    transition: background-color 0.2s;
+}

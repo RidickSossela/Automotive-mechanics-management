@@ -1,0 +1,26 @@
+:root{--brand:#0d3b66;--accent:#ffb703;--muted:#6c757d}
+body{background:#f4f7fb;color:#222}
+.sidebar{background:linear-gradient(180deg,var(--brand),#072a4a);color:#fff;min-height:100vh}
+.sidebar a{color:rgba(255,255,255,0.9)}
+.brand{font-weight:700;letter-spacing:1px}
+.card-vehicle{border-left:4px solid var(--accent)}
+.table thead th{border-bottom:2px solid #e9ecef}
+.nav-icon{width:28px;text-align:center}
+.topbar{background:#fff;border-bottom:1px solid #e9ecef}
+/* helpers */
+/* button icon */
+.btn-icon{padding:.45rem .6rem;min-width:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:.4rem}
+.btn-icon i{font-size:1.05rem}
+.btn-icon:hover{background:#fff8ea}
+.btn-icon:focus{outline:3px solid rgba(255,183,3,0.25);outline-offset:2px}
+
+/* header / card helpers */
+.header-card{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.header-card .title{display:flex;align-items:center;gap:.75rem}
+.header-card .title i{font-size:1.25rem;color:var(--brand)}
+.card-small{border-radius:.6rem;box-shadow:0 1px 6px rgba(16,24,40,0.04);border:1px solid #e9eef6}
+.card-small .card-body{padding:1rem 1.25rem}
+/* responsive tweaks */
+@media (max-width:767px){
+  .sidebar{position:absolute;z-index:1040}
+}

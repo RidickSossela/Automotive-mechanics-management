@@ -1,0 +1,18 @@
+<div class="card mb-3 card-small">
+  <div class="card-body header-card">
+    <div class="title">
+      @if(isset($icon))
+        <i class="bi {{ $icon }} fs-4 text-muted"></i>
+      @endif
+      <div>
+        <h5 class="mb-0">{{ $title }}</h5>
+        @if(isset($subtitle))
+          <small class="text-muted">{{ $subtitle }}</small>
+        @endif
+      </div>
+    </div>
+    <div>
+      {!! $actions ?? '' !!}
+    </div>
+  </div>
+</div>
